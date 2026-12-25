@@ -1,0 +1,12 @@
+# Bí mật: không bao giờ đẩy lên git
+service_account.json
+config.json
+
+# Phiên đăng nhập Zalo + lượt đang làm dở (riêng từng máy)
+zalo_profile/
+dang_do/
+
+# Môi trường + log
+.venv/
+*.log
+__pycache__/

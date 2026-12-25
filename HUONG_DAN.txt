@@ -1,0 +1,41 @@
+TOOL LẤY ĐƠN ZALO  –  2 cách ra lệnh: hộp trong sheet, hoặc nhắn cho bot
+
+A. CÀI TRÊN MỖI SHEET KHÁCH (1 lần cho mỗi sheet)
+ 1. Chia sẻ sheet cho  kickscrew-sheets-sync@data-crawler-512906.iam.gserviceaccount.com  quyền Người chỉnh sửa.
+ 2. Trong sheet: Tiện ích mở rộng > Apps Script > dấu + > Tập lệnh, đặt tên LayDonZalo, dán hết file LayDonZalo.gs, Lưu.
+    (Đã dán bản cũ thì xóa hết nội dung cũ rồi dán bản này.)
+ 3. Chọn hàm caiDatLayDonZalo > Chạy > cho phép.
+ 4. Tải lại sheet, sẽ có menu "📥 Lấy đơn Zalo".
+
+B. TẠO BOT ZALO (1 lần, dùng chung cho mọi khách và mọi máy)
+ 1. Trong Zalo, tìm OA "Zalo Bot Manager" > menu "Tạo bot". Tên phải bắt đầu bằng chữ Bot, ví dụ: Bot Lay Don.
+ 2. Zalo nhắn lại Bot Token. Token là mật khẩu của bot, không gửi cho ai.
+ (Thích Telegram hơn thì tạo bot ở @BotFather, tool tự nhận ra loại bot.)
+
+C. CÀI TRÊN MÁY CÔNG TY (1 lần)
+ 1. Giải nén vào D:\Projects\LAY_DON_ZALO (nằm cạnh FILL_INFORMATION để tool tự lấy khóa có sẵn).
+ 2. Mở cai_dat.bat, chờ chữ XONG.
+ 3. Mở CHAY.bat. Tool hỏi token bot thì dán vào, Enter.
+ 4. Cửa sổ Zalo hiện ra thì quét mã QR.
+ 5. Cửa sổ đen hiện mã 6 số. Mở chat với bot, nhắn mã đó để ghép. Bot chỉ nghe lệnh của tài khoản đã ghép.
+ 6. Muốn tool tự mở cùng Windows: chạy TU_BAT_CUNG_WINDOWS.bat.
+
+D. CÀI TRÊN LAPTOP Ở NHÀ (1 lần, làm sau khi máy công ty đã chạy được)
+ 1. Chép cả thư mục LAY_DON_ZALO sang laptop bằng USB, TRỪ hai thư mục .venv và zalo_profile.
+ 2. Mở cai_dat.bat, rồi CHAY.bat, quét mã QR. Bot không phải ghép lại.
+ service_account.json và config.json là KHÓA. Đừng gửi qua Zalo, email hay link Drive công khai.
+
+E. DÙNG HẰNG NGÀY  (máy phải bật, không gập, CHAY.bat đang mở)
+ Cách 1: vào sheet khách > 📥 Lấy đơn Zalo > chọn ngày giờ > Lấy đơn.
+ Cách 2: nhắn bot, ví dụ
+    lấy đơn Mỹ Vân 9h-11h
+    lấy đơn Vladi từ 14h hôm qua đến giờ
+    lấy đơn Mỹ Vân sau 9:16 hôm nay, tỷ giá 4.020
+    lấy đơn Mỹ Vân và Vladi 23/12
+    lấy đơn Mỹ Vân          (từ lần trước đến giờ)
+    trạng thái
+ Ô tô vàng trong sheet là chỗ cần xem lại.
+
+THÊM KHÁCH: mở THEM_KHACH.bat, nhập tên chat và link sheet, rồi làm phần A cho sheet đó.
+Sheet mới phải có các cột: Ngày, Link, Mẫu/Loại, Số lượng cần đặt, Giá (hoặc tên tiếng Anh như sheet Vladi).
+LỖI: gửi file lay_don_zalo.log (trong đó không có khóa nào).

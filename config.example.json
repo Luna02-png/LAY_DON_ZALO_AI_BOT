@@ -1,0 +1,19 @@
+{
+  "gemini_api_key": "",
+  "gemini_model": "",
+  "openrouter_api_key": "",
+  "credentials": "service_account.json",
+  "poll_seconds": 8,
+  "zalo_url": "https://chat.zalo.me/",
+  "headless": false,
+  "keep_awake": true,
+  "ai_wait_minutes": 10,
+  "late_days": 3,
+  "tracking_sheet": "",
+  "bot_kind": "zalo",
+  "bot_token": "",
+  "bot_owner": "",
+  "bot_chat": "",
+  "customers": [],
+  "bot_asked": false
+}
